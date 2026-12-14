@@ -285,6 +285,7 @@ var globalAttrValSanitizationContext = map[string]sanitizationContext{
 	"hreflang":              sanitizationContextNone,
 	"id":                    sanitizationContextIdentifier,
 	"inert":                 sanitizationContextNone,
+	"integrity":             sanitizationContextNone,
 	"ismap":                 sanitizationContextNone,
 	"itemid":                sanitizationContextNone,
 	"itemprop":              sanitizationContextNone,
