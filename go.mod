@@ -1,5 +1,5 @@
 module github.com/google/safehtml
 
-go 1.16
+go 1.25.0
 
-require golang.org/x/text v0.3.3
+require golang.org/x/text v0.39.0
